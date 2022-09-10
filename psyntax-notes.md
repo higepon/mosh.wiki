@@ -47,4 +47,8 @@ import (rnrs) (mosh pp))
 
 You may wonder how ```(srfi :176)``` expanded.
 
+```
+>(begin (set! ob1@configurations (unspecified)) (set! ob3@get-config (unspecified)) (set! ob5@get-configs (unspecified)) (set! ob1@configurations (cons (list 'library-path 'Show core library path. (standard-library-path)) (cons (list 'mosh-cache-dir 'Show auto-compilation-cache directory path (P6df@P5be@mosh-cache-dir)) '((version Show version. 0.2.8-rc4) (prefix Show prefix. /usr/local))))) (set! obc@ob1@configurations ob1@configurations) (set! ob3@get-config (lambda (ob6@key) (let ((ob8@t (assoc ob6@key ob1@configurations))) (if ob8@t (caddr ob8@t) (error 'get-config 'unknown configuration parameter ob6@key))))) (set! obd@ob3@get-config ob3@get-config) (set! ob5@get-configs (lambda () (map (lambda (oba@x) (list (car oba@x) (cadr oba@x))) ob1@configurations))) (set! obe@ob5@get-configs ob5@get-configs) (void))(begin (set! ob11@version-alist (unspecified)) (set! ob11@version-alist (lambda () (list (list 'version (obd@ob3@get-config 'version)) (list 'command (mosh-executable-name)) '(scheme.id mosh) (list 'install-dir (obd@ob3@get-config 'prefix)) '(languages scheme r6rs) '(encodings utf-8) (list 'mosh.cache-dir (obd@ob3@get-config 'mosh-cache-dir)) '(website https://mosh.monaos.org/) (cons 'scheme.path (P998@P7d4@library-path))))) (set! ob12@ob11@version-alist ob11@version-alist) (void))
+```
+
 ### What psyntax is doing
