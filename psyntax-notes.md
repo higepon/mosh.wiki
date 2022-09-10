@@ -8,4 +8,4 @@ To run an r6rs script on your system, you'll need the following files:
 - The pre-built/psyntax-host.pp file. => psyntax.scm
 
 ### psyntax entry point in Mosh
-In ```VM::activateR6RSMode```, the VM loads compiled psyntax.scm.
+In ```VM::activateR6RSMode```, the VM loads compiled psyntax.scm. In pysntax/main.ss sexp read is executed as ```(compile-r6rs-top-level x*)```.
