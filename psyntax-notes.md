@@ -46,6 +46,7 @@ import (rnrs) (mosh pp))
 ```
 
 You may wonder how ```(srfi :176)``` expanded.
+As you can see ```(mosh config)``` is also expanded there.
 
 ```
 (begin
