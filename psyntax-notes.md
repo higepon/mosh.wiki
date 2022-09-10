@@ -34,3 +34,17 @@ import (rnrs) (mosh pp))
        (set! dummy (begin (mJ198@mJ14@pp 'Hello, World) (void)))
        (set! mJ19d@mJ19c@dummy dummy) (void))
 ```
+
+#### Example3
+```
+(import (rnrs) (srfi :176))
+
+(display (version-alist))
+=>
+(begin (set! dummy (unspecified))
+       (set! dummy (begin (display (mL12@mL11@version-alist)) (void))) (set! mL16@mL15@dummy dummy) (void))
+```
+
+You may wonder how ```(srfi :176)``` expanded.
+
+### What psyntax is doing
