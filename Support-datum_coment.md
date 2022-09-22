@@ -35,3 +35,9 @@ declarations
 #### How to debug
 - [parsing - How can I debug my flex/bison grammar? - Stack Overflow](https://stackoverflow.com/questions/50821203/how-can-i-debug-my-flex-bison-grammar)
 - [Bison 3.8.1l#Debugging](https://www.gnu.org/software/bison/manual/bison.html#Debugging)
+  - [ ] [Debugging (Bison 3.8.1)](https://www.gnu.org/software/bison/manual/html_node/Debugging.html)
+    - [ ] [Algorithm (Bison 3.8.1)](https://www.gnu.org/software/bison/manual/html_node/Algorithm.html)
+    - [ ] [Counterexamples (Bison 3.8.1)](https://www.gnu.org/software/bison/manual/html_node/Counterexamples.html)
+    - [ ] [Graphviz (Bison 3.8.1)](https://www.gnu.org/software/bison/manual/html_node/Graphviz.html)
+    - [ ] [Xml (Bison 3.8.1)](https://www.gnu.org/software/bison/manual/html_node/Xml.html)
+    - [ ] [Debugging (Bison 3.8.1)](https://www.gnu.org/software/bison/manual/html_node/Debugging.html)
