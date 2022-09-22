@@ -44,6 +44,12 @@ declarations
    - [x] [Shift/Reduce (Bison 3.8.1)](https://www.gnu.org/software/bison/manual/html_node/Shift_002fReduce.html)
       - if shift/reduce conflicts, the parse chooses shift. eg) if ```expr then stmt else``` vs  ```if expr then```
    - [ ] [Precedence (Bison 3.8.1)](https://www.gnu.org/software/bison/manual/html_node/Precedence.html)
+     - [ ] [Why Precedence (Bison 3.8.1)](https://www.gnu.org/software/bison/manual/html_node/Why-Precedence.html)
+     - [ ] [Using Precedence (Bison 3.8.1)](https://www.gnu.org/software/bison/manual/html_node/Using-Precedence.html)
+     - [ ] [Precedence Only (Bison 3.8.1)](https://www.gnu.org/software/bison/manual/html_node/Precedence-Only.html)
+     - [ ] [Precedence Examples (Bison 3.8.1)](https://www.gnu.org/software/bison/manual/html_node/Precedence-Examples.html)
+     - [ ] [How Precedence (Bison 3.8.1)](https://www.gnu.org/software/bison/manual/html_node/How-Precedence.html)
+     - [ ] [Non Operators (Bison 3.8.1)](https://www.gnu.org/software/bison/manual/html_node/Non-Operators.html)
    - [ ] [Contextual Precedence (Bison 3.8.1)](https://www.gnu.org/software/bison/manual/html_node/Contextual-Precedence.html)
    - [ ] [Parser States (Bison 3.8.1)](https://www.gnu.org/software/bison/manual/html_node/Parser-States.html)
    - [ ] [Reduce/Reduce (Bison 3.8.1)](https://www.gnu.org/software/bison/manual/html_node/Reduce_002fReduce.html)
