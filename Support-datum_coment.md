@@ -65,7 +65,8 @@ declarations
 - [x] [Counterexamples (Bison 3.8.1)](https://www.gnu.org/software/bison/manual/html_node/Counterexamples.html)
 - [x] [Graphviz (Bison 3.8.1)](https://www.gnu.org/software/bison/manual/html_node/Graphviz.html)
 - [x] [Xml (Bison 3.8.1)](https://www.gnu.org/software/bison/manual/html_node/Xml.html)
-- [ ] [Debugging (Bison 3.8.1)](https://www.gnu.org/software/bison/manual/html_node/Debugging.html)
-  - [ ] [Tracing (Bison 3.8.1)](https://www.gnu.org/software/bison/manual/html_node/Tracing.html)
+- [x] [Debugging (Bison 3.8.1)](https://www.gnu.org/software/bison/manual/html_node/Debugging.html)
+  - [x] [Tracing (Bison 3.8.1)](https://www.gnu.org/software/bison/manual/html_node/Tracing.html)
     - [x] [Enabling Traces (Bison 3.8.1)](https://www.gnu.org/software/bison/manual/html_node/Enabling-Traces.html)
-    - [ ] [Mfcalc Traces (Bison 3.8.1)](https://www.gnu.org/software/bison/manual/html_node/Mfcalc-Traces.html)
+    - [x] [Mfcalc Traces (Bison 3.8.1)](https://www.gnu.org/software/bison/manual/html_node/Mfcalc-Traces.html)
+      - [x] Might be useful later.
