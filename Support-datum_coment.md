@@ -36,6 +36,8 @@ declarations
 - [parsing - How can I debug my flex/bison grammar? - Stack Overflow](https://stackoverflow.com/questions/50821203/how-can-i-debug-my-flex-bison-grammar)
 ##### [Debugging (Bison 3.8.1)](https://www.gnu.org/software/bison/manual/html_node/Debugging.html)
 - [ ] [Algorithm (Bison 3.8.1)](https://www.gnu.org/software/bison/manual/html_node/Algorithm.html)
+   - shift: push tokens to stack
+   - reduce: matched a group of tokens is replaced by one token(= lhs in the grammer) in the stack.
 - [ ] [Counterexamples (Bison 3.8.1)](https://www.gnu.org/software/bison/manual/html_node/Counterexamples.html)
 - [ ] [Graphviz (Bison 3.8.1)](https://www.gnu.org/software/bison/manual/html_node/Graphviz.html)
 - [ ] [Xml (Bison 3.8.1)](https://www.gnu.org/software/bison/manual/html_node/Xml.html)
