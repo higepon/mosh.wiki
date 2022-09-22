@@ -42,7 +42,7 @@ declarations
    - [ ] [Lookahead (Bison 3.8.1)](https://www.gnu.org/software/bison/manual/html_node/Lookahead.html)
      - lookahead token is stored in yychar.
    - [ ] [Shift/Reduce (Bison 3.8.1)](https://www.gnu.org/software/bison/manual/html_node/Shift_002fReduce.html)
-      - if shift/reduce conflicts, the parse chooses shift. eg) if ```expr then stmt else`` vs  ```if expr then```
+      - if shift/reduce conflicts, the parse chooses shift. eg) if ```expr then stmt else``` vs  ```if expr then```
    - [ ] [Precedence (Bison 3.8.1)](https://www.gnu.org/software/bison/manual/html_node/Precedence.html)
    - [ ] [Contextual Precedence (Bison 3.8.1)](https://www.gnu.org/software/bison/manual/html_node/Contextual-Precedence.html)
    - [ ] [Parser States (Bison 3.8.1)](https://www.gnu.org/software/bison/manual/html_node/Parser-States.html)
