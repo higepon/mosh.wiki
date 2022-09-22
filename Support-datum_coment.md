@@ -33,4 +33,5 @@ declarations
     ;
 ```
 #### How to debug
-[parsing - How can I debug my flex/bison grammar? - Stack Overflow](https://stackoverflow.com/questions/50821203/how-can-i-debug-my-flex-bison-grammar)
+- [parsing - How can I debug my flex/bison grammar? - Stack Overflow](https://stackoverflow.com/questions/50821203/how-can-i-debug-my-flex-bison-grammar)
+- [Bison 3.8.1l#Debugging](https://www.gnu.org/software/bison/manual/bison.html#Debugging)
