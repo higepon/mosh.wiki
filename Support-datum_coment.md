@@ -39,7 +39,7 @@ declarations
    - shift: push tokens to stack
    - reduce: matched a group of tokens is replaced by one token(= lhs in the grammer) in the stack.
    - reduce continues until the entire input down to a single grouping which is start symbol.
-   - [ ] [Lookahead (Bison 3.8.1)](https://www.gnu.org/software/bison/manual/html_node/Lookahead.html)
+   - [*] [Lookahead (Bison 3.8.1)](https://www.gnu.org/software/bison/manual/html_node/Lookahead.html)
      - yychar is stored in yychar.
    - [ ] [Shift/Reduce (Bison 3.8.1)](https://www.gnu.org/software/bison/manual/html_node/Shift_002fReduce.html)
    - [ ] [Precedence (Bison 3.8.1)](https://www.gnu.org/software/bison/manual/html_node/Precedence.html)
