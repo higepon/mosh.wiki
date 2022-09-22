@@ -54,8 +54,9 @@ declarations
    - [x] [Contextual Precedence (Bison 3.8.1)](https://www.gnu.org/software/bison/manual/html_node/Contextual-Precedence.html)
      - ```%prec```
    - [x] [Parser States (Bison 3.8.1)](https://www.gnu.org/software/bison/manual/html_node/Parser-States.html)
-   - [ ] [Reduce/Reduce (Bison 3.8.1)](https://www.gnu.org/software/bison/manual/html_node/Reduce_002fReduce.html)
+   - [x] [Reduce/Reduce (Bison 3.8.1)](https://www.gnu.org/software/bison/manual/html_node/Reduce_002fReduce.html)
      - reduce/reduce conflict. Bison chooses to use the rule that appears first in the grammer file.
+     - __REREAD THIS__
    - [ ] [Mysterious Conflicts (Bison 3.8.1)](https://www.gnu.org/software/bison/manual/html_node/Mysterious-Conflicts.html)
    - [ ] [Tuning LR (Bison 3.8.1)](https://www.gnu.org/software/bison/manual/html_node/Tuning-LR.html)
    - [ ] [Generalized LR Parsing (Bison 3.8.1)](https://www.gnu.org/software/bison/manual/html_node/Generalized-LR-Parsing.html)
