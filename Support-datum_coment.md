@@ -32,3 +32,5 @@ declarations
     | declarations declaration
     ;
 ```
+#### How to debug
+[parsing - How can I debug my flex/bison grammar? - Stack Overflow](https://stackoverflow.com/questions/50821203/how-can-i-debug-my-flex-bison-grammar)
