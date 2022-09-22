@@ -48,10 +48,11 @@ declarations
      - [x] [Using Precedence (Bison 3.8.1)](https://www.gnu.org/software/bison/manual/html_node/Using-Precedence.html)
        - Use %left  or %right to let the parser know your choice.
      - [x] [Precedence Only (Bison 3.8.1)](https://www.gnu.org/software/bison/manual/html_node/Precedence-Only.html)
-     - [ ] [Precedence Examples (Bison 3.8.1)](https://www.gnu.org/software/bison/manual/html_node/Precedence-Examples.html)
-     - [ ] [How Precedence (Bison 3.8.1)](https://www.gnu.org/software/bison/manual/html_node/How-Precedence.html)
-     - [ ] [Non Operators (Bison 3.8.1)](https://www.gnu.org/software/bison/manual/html_node/Non-Operators.html)
-   - [ ] [Contextual Precedence (Bison 3.8.1)](https://www.gnu.org/software/bison/manual/html_node/Contextual-Precedence.html)
+     - [x] [Precedence Examples (Bison 3.8.1)](https://www.gnu.org/software/bison/manual/html_node/Precedence-Examples.html)
+     - [x] [How Precedence (Bison 3.8.1)](https://www.gnu.org/software/bison/manual/html_node/How-Precedence.html)
+     - [x] [Non Operators (Bison 3.8.1)](https://www.gnu.org/software/bison/manual/html_node/Non-Operators.html)
+   - [x] [Contextual Precedence (Bison 3.8.1)](https://www.gnu.org/software/bison/manual/html_node/Contextual-Precedence.html)
+     - ```%prec```
    - [ ] [Parser States (Bison 3.8.1)](https://www.gnu.org/software/bison/manual/html_node/Parser-States.html)
    - [ ] [Reduce/Reduce (Bison 3.8.1)](https://www.gnu.org/software/bison/manual/html_node/Reduce_002fReduce.html)
    - [ ] [Mysterious Conflicts (Bison 3.8.1)](https://www.gnu.org/software/bison/manual/html_node/Mysterious-Conflicts.html)
