@@ -13,3 +13,22 @@ Rewrite Reader.y in a way that R7RS describes list and dot list.
 〈vector〉 −→ #(〈datum〉*)
 〈label〉 −→ # 〈uinteger 10〉
 ```
+
+#### How do you express * and + in Bison grammer?
+Per https://stackoverflow.com/questions/29235967/bison-one-or-more-occurrences-in-grammar-file
+
+One or more:
+```
+declarations
+    : declaration
+    | declarations declaration
+    ;
+```
+
+Zero or more:
+```
+declarations
+    : /* empty */
+    | declarations declaration
+    ;
+```
