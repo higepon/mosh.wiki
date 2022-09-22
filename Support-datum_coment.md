@@ -39,9 +39,9 @@ declarations
    - shift: push tokens to stack
    - reduce: matched a group of tokens is replaced by one token(= lhs in the grammer) in the stack.
    - reduce continues until the entire input down to a single grouping which is start symbol.
-   - [ ] [Lookahead (Bison 3.8.1)](https://www.gnu.org/software/bison/manual/html_node/Lookahead.html)
+   - [x] [Lookahead (Bison 3.8.1)](https://www.gnu.org/software/bison/manual/html_node/Lookahead.html)
      - lookahead token is stored in yychar.
-   - [ ] [Shift/Reduce (Bison 3.8.1)](https://www.gnu.org/software/bison/manual/html_node/Shift_002fReduce.html)
+   - [x] [Shift/Reduce (Bison 3.8.1)](https://www.gnu.org/software/bison/manual/html_node/Shift_002fReduce.html)
       - if shift/reduce conflicts, the parse chooses shift. eg) if ```expr then stmt else``` vs  ```if expr then```
    - [ ] [Precedence (Bison 3.8.1)](https://www.gnu.org/software/bison/manual/html_node/Precedence.html)
    - [ ] [Contextual Precedence (Bison 3.8.1)](https://www.gnu.org/software/bison/manual/html_node/Contextual-Precedence.html)
