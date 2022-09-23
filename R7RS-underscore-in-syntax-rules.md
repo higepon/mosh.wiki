@@ -26,4 +26,28 @@ pear in a 〈pattern〉
 (underscore foo) => 'other
 (underscore _) => '_
 ```
+
+#### How can we make ```_``` not to refer the element?
 ```
+  (define syntax-rules-macro
+    (lambda (e)
+      (syntax-match e ()
+        ((_ (lits ...)
+            (pat* tmp*) ...)
+         (begin
+           (verify-literals lits e)
+           (bless `(lambda (x)
+                     (syntax-case x ,lits
+                       ,@(map (lambda (pat tmp)
+                                (syntax-match pat ()
+                                  [(_ . rest)
+                                   `((g . ,rest) (syntax ,tmp))]
+                                  [_
+                                   (syntax-violation #f
+                                      "invalid syntax-rules pattern"
+                                      e pat)]))
+                              pat* tmp*)))))))))
+```
+
+syntax-rules are parsed into literals(lits), patterns(pat*) and templates (tmp*). It is converted into syntax-case with multiple syntax-match.
+And expanded as ````((g . ,rest) (syntax ,tmp)```. So I think ```(syntax ,tmp)``` is the body. In tmp in the body, (I think)```_``` is referring to the element.
