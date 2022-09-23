@@ -52,6 +52,11 @@ pear in a 〈pattern〉
 syntax-rules are parsed into literals(lits), patterns(pat*) and templates (tmp*). It is converted into syntax-case with multiple syntax-match.
 And expanded as ```((g . ,rest) (syntax ,tmp)```. So I think ```(syntax ,tmp)``` is the body. In tmp in the body, (I think)```_``` is referring to the element.
 
+#### Quick psyntax iteration
+```
+(cd boot/runtimes/psyntax-mosh/; make; cd ../.. ; make ../src/psyntax_mosh_image.c &&  make && MOSH_DEBUG=1 ./mosh ./m.scm 
+```
+
 
 TODO
 - write syntax write which outputs only useful information! Maybe cut the list.
