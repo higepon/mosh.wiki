@@ -50,4 +50,4 @@ pear in a 〈pattern〉
 ```
 
 syntax-rules are parsed into literals(lits), patterns(pat*) and templates (tmp*). It is converted into syntax-case with multiple syntax-match.
-And expanded as ````((g . ,rest) (syntax ,tmp)```. So I think ```(syntax ,tmp)``` is the body. In tmp in the body, (I think)```_``` is referring to the element.
+And expanded as ```((g . ,rest) (syntax ,tmp)```. So I think ```(syntax ,tmp)``` is the body. In tmp in the body, (I think)```_``` is referring to the element.
