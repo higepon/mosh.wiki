@@ -61,6 +61,7 @@ My next question is how pattern literal is treated in the process. Let's start f
   - ```  (define syntax-transformer```
     - ```(define regen``` is the place where build ```quote```.
     - ```(define gen-syntax``` both quote and _ is identified as id?
+      - _ is becoming (list 'ref var) but how can we make it (quote?
 - How syntax-match treat ```_```. Is it literal? variable? or?
 - How can I make ```_``` match anything but not become variable?
 
