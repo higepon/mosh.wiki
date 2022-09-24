@@ -55,6 +55,8 @@ And expanded as ```((g . ,rest) (syntax ,tmp)```. So I think ```(syntax ,tmp)```
 
 My next question is how pattern literal is treated in the process. Let's start from syntax-rules-macro, it is handled by ```(syntax-case x ,lits```. 
 
+- What is g in ```((g . ,rest) (syntax ,tmp))]```?
+  - This is pattern clause in syntax-case. So it is pattern variable g.
 - How syntax-match treat ```_```. Is it literal? variable? or?
 - How can I make ```_``` match anything but not become variable?
 
