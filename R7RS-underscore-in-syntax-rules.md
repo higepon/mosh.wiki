@@ -52,6 +52,10 @@ pear in a 〈pattern〉
 syntax-rules are parsed into literals(lits), patterns(pat*) and templates (tmp*). It is converted into syntax-case with multiple syntax-match.
 And expanded as ```((g . ,rest) (syntax ,tmp)```. So I think ```(syntax ,tmp)``` is the body. In tmp in the body, (I think)```_``` is referring to the element.
 
+
+My next question is how pattern literal is treated in the process. Let's start from syntax-rules-macro, it is handled by ```(syntax-case x ,lits```. 
+
+
 #### Quick psyntax iteration
 ```
 (cd boot/runtimes/psyntax-mosh/; make; cd ../.. ; make ../src/psyntax_mosh_image.c &&  make && MOSH_DEBUG=1 ./mosh ./m.scm 
