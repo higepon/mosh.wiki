@@ -58,6 +58,8 @@ My next question is how pattern literal is treated in the process. Let's start f
 - What is g in ```((g . ,rest) (syntax ,tmp))]```?
   - This is pattern clause in syntax-case. So it is pattern variable g.
 - Is g refereed in ```(syntax ,tmp)```
+  - ```  (define syntax-transformer```
+    - ```(define regen``` is the place where build ```quote```.
 - How syntax-match treat ```_```. Is it literal? variable? or?
 - How can I make ```_``` match anything but not become variable?
 
