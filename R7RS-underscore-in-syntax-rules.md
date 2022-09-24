@@ -55,6 +55,7 @@ And expanded as ```((g . ,rest) (syntax ,tmp)```. So I think ```(syntax ,tmp)```
 
 My next question is how pattern literal is treated in the process. Let's start from syntax-rules-macro, it is handled by ```(syntax-case x ,lits```. 
 
+what is ```(g . ,rest) ``` here?
 
 #### Quick psyntax iteration
 ```
