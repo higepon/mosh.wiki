@@ -3,6 +3,8 @@ https://docs.github.com/en/codespaces
 - __done__ [GitHub Codespaces overview - GitHub Docs](https://docs.github.com/en/codespaces/overview)
   - [Introduction to dev containers - GitHub Docs](https://docs.github.com/en/codespaces/setting-up-your-project-for-codespaces/introduction-to-dev-containers)
     - Here's how to specify Dockerfile.
+    - [Features](https://containers.dev/features)
+    - [Dev Container Features reference](https://containers.dev/implementors/features/)
     - [Development Container Specification](https://containers.dev/implementors/spec/)
   - __done__ [Quickstart for GitHub Codespaces - GitHub Docs](https://docs.github.com/en/codespaces/getting-started/quickstart)
   - __done__ [Creating a codespace for a repository - GitHub Docs](https://docs.github.com/en/codespaces/developing-in-codespaces/creating-a-codespace-for-a-repository)
