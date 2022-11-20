@@ -2,6 +2,7 @@ https://docs.github.com/en/codespaces
 
 - __done__ [GitHub Codespaces overview - GitHub Docs](https://docs.github.com/en/codespaces/overview)
   - [Introduction to dev containers - GitHub Docs](https://docs.github.com/en/codespaces/setting-up-your-project-for-codespaces/introduction-to-dev-containers)
+    - [Development Container Specification](https://containers.dev/implementors/spec/)
   - __done__ [Quickstart for GitHub Codespaces - GitHub Docs](https://docs.github.com/en/codespaces/getting-started/quickstart)
   - __done__ [Creating a codespace for a repository - GitHub Docs](https://docs.github.com/en/codespaces/developing-in-codespaces/creating-a-codespace-for-a-repository)
     - [The codespace lifecycle - GitHub Docs](https://docs.github.com/en/codespaces/developing-in-codespaces/the-codespace-lifecycle)
