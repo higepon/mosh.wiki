@@ -7,7 +7,7 @@ https://docs.github.com/en/codespaces
     - [The codespace lifecycle - GitHub Docs](https://docs.github.com/en/codespaces/developing-in-codespaces/the-codespace-lifecycle)
     - [About GitHub Codespaces prebuilds - GitHub Docs](https://docs.github.com/en/codespaces/prebuilding-your-codespaces/about-github-codespaces-prebuilds)
     - [Changing the machine type for your codespace - GitHub Docs](https://docs.github.com/en/codespaces/customizing-your-codespace/changing-the-machine-type-for-your-codespace#about-machine-types)
-  - [Creating a codespace from a template - GitHub Docs](https://docs.github.com/en/codespaces/developing-in-codespaces/creating-a-codespace-from-a-template)
+  - __done__ [Creating a codespace from a template - GitHub Docs](https://docs.github.com/en/codespaces/developing-in-codespaces/creating-a-codespace-from-a-template)
   - [Opening an existing codespace - GitHub Docs](https://docs.github.com/en/codespaces/developing-in-codespaces/opening-an-existing-codespace)
   - [Deep dive into GitHub Codespaces - GitHub Docs](https://docs.github.com/en/codespaces/getting-started/deep-dive)
   - [About billing for GitHub Codespaces - GitHub Docs](https://docs.github.com/en/billing/managing-billing-for-github-codespaces/about-billing-for-github-codespaces)
