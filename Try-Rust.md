@@ -14,3 +14,7 @@ Based on[Introduction - Writing Interpreters in Rust: a Guide](https://rust-host
 - Well designed Rust code.
 
 ## Milestones
+- M1: Just build the example
+- M2: Define Fixnum and it's predicate
+- M3: Create simple VM to just evaluate constant
+- M4: Update VM to run addtion
