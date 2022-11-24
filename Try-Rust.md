@@ -18,3 +18,4 @@ Based on[Introduction - Writing Interpreters in Rust: a Guide](https://rust-host
 - M2: Define Fixnum and it's predicate
 - M3: Create simple VM to just evaluate constant
 - M4: Update VM to run addtion
+- M5: Come up with a rough idea of how we implement GC.
